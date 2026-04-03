@@ -1,7 +1,4 @@
 # AI-Powered-Job-Application-Semi-Automation
-AI-Powered Job Application Semi Automation (n8n + OpenAI + Google Workspace)
-# AI-Powered Job Application Automation
-
 Built an end-to-end automation pipeline to streamline job applications using n8n, OpenAI, and Google Workspace.
 
 ## 🚀 Problem
